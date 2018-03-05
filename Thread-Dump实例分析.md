@@ -106,8 +106,10 @@ KiB Swap:  8253436 total,    21896 used,  8231540 free.  3149116 cached Mem
 
 
 4、通过查找PID为2952对应的16进制参数“0xB88” ，确定当前线程状态
+
 [root@XWF-Server:/home/ubuntu]# printf "%x\n" 2952
-[root@XWF-Server:/home/ubuntu]# B88
+
+B88
 
 
 5、依据线程状态定位、分析问题代码所在行
