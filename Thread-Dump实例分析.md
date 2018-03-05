@@ -12,6 +12,7 @@
 1、使用Top命令查看CPU使用率较高的Java进程
 
 [root@XWF-Server:/home/ubuntu]# top
+
 Tasks: 125 total,   1 running, 124 sleeping,   0 stopped,   0 zombie
 %Cpu(s):  2.9 us,  0.4 sy,  0.0 ni, 96.3 id,  0.4 wa,  0.0 hi,  0.0 si,  0.0 st
 KiB Mem:   8038792 total,  6798008 used,  1240784 free,   273004 buffers
@@ -55,6 +56,7 @@ KiB Swap:  8253436 total,    21896 used,  8231540 free.  3149080 cached Mem
 2、使用Top命令加参数H、p查看CPU使用率较高的Java线程
 
 [root@XWF-Server:/home/ubuntu]# top -H -p 2835
+
 top - 09:47:31 up 122 days, 11:32,  4 users,  load average: 0.02, 0.06, 0.01
 Threads:  56 total,   0 running,  56 sleeping,   0 stopped,   0 zombie
 %Cpu(s):  1.0 us,  1.0 sy,  0.0 ni, 97.7 id,  0.2 wa,  0.0 hi,  0.2 si,  0.0 st
