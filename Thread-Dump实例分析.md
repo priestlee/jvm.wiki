@@ -114,5 +114,11 @@ KiB Swap:  8253436 total,    21896 used,  8231540 free.  3149116 cached Mem
 B88
 
 
-5、依据线程状态定位、分析问题代码所在行
+5、查看堆栈信息
+
+[root@XWF-Server:/home/ubuntu]# jstack 2835 | grep ‘0xB88’ -C5 --color
+
+
+
+6、依据线程状态定位、分析问题代码所在行
 
